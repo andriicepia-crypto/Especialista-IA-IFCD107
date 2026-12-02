@@ -1,0 +1,43 @@
+{
+  "proyecto": "Hoja sana o enferma, y cuándo no fiarnos del modelo? (Patatas)",
+  "equipo": "5 Green",
+  "integrantes": [
+    "Cristina",
+    "Miguel",
+    "Fran",
+    "Andri",
+    "Anzhela"
+  ],
+  "dataset_origen": "datos/inventario_papas_pv.csv",
+  "modelo_candidato": "RandomForest_hoja3",
+  "fecha_guardado": "2026-12-02 10:13",
+  "semilla": 42,
+  "datos_hash": "c09a03cd",
+  "metrica_validacion": "F1_macro",
+  "valor_validacion_f1_macro": 0.605,
+  "desv_validacion_f1_macro": 0.039,
+  "test_f1_macro_unica_vez": 0.5477,
+  "test_accuracy_unica_vez": 0.8956,
+  "variables": [
+    "brillo",
+    "contraste",
+    "verdor",
+    "ratio_verdor_brillo",
+    "ratio_contraste_brillo",
+    "indice_vigor"
+  ],
+  "versiones": {
+    "equipo": "5 Green",
+    "miembros": [
+      "Cristina",
+      "Miguel",
+      "Fran",
+      "Andri",
+      "Anzhela"
+    ],
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  }
+}

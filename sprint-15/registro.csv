@@ -1,0 +1,13 @@
+id,fecha,responsable,modelo,hiperparametros,datos_hash,semilla,metrica,valor_cv,desv_cv,tiempo_s,notas
+1,2026-12-02 09:00,Tu_Nombre,Baseline,"{""strategy"": ""prior""}",dd7ab1f3,42,AUC,0.5,0.0,0.1,referencia mínima
+2,2026-12-02 09:00,Tu_Nombre,RegresionLogistica,"{""C"": 1.0}",dd7ab1f3,42,AUC,0.7163,0.0102,0.15,primer modelo lineal
+3,2026-12-02 09:00,Tu_Nombre,RandomForest,"{""n_estimators"": 100}",dd7ab1f3,42,AUC,0.796,0.0259,1.76,modelo no lineal de ensamble
+4,2026-12-02 09:00,Tu_Nombre,HistGradientBoosting,"{""max_iter"": 100}",dd7ab1f3,42,AUC,0.8143,0.0362,1.16,modelo de boosting rápido
+5,2026-12-02 10:24,Francis,RandomForest,"{""min_samples_leaf"": 5, ""n_estimators"": 200}",dd7ab1f3,42,AUC,0.832,0.0193,6.02,Bosque aleatorio con ajustes básicos
+6,2026-12-02 10:24,Miguel,HistGradientBoosting,"{""defecto"": true}",dd7ab1f3,42,AUC,0.8143,0.0362,1.81,Boosting rápido con parámetros por defecto
+7,2026-12-02 10:24,Cristina,RedNeuronal_MLP,"{""early_stopping"": true, ""hidden_layer_sizes"": [32, 16], ""max_iter"": 300}",dd7ab1f3,42,AUC,0.5406,0.0327,1.05,Red neuronal MLP clásica
+8,2026-12-02 10:24,Andrii,RandomForest_prof3,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",dd7ab1f3,42,AUC,0.8322,0.0193,3.28,Ajustando profundidad máxima a 3
+9,2026-12-02 10:24,Andrii,RandomForest_prof6,"{""max_depth"": 6, ""min_samples_leaf"": 5, ""n_estimators"": 200}",dd7ab1f3,42,AUC,0.8428,0.0141,3.64,Ajustando profundidad máxima a 6
+10,2026-12-02 10:24,Andrii,RandomForest_prof10,"{""max_depth"": 10, ""min_samples_leaf"": 5, ""n_estimators"": 200}",dd7ab1f3,42,AUC,0.8358,0.0193,4.0,Ajustando profundidad máxima a 10
+11,2026-12-02 10:24,Anzhela,RandomForest,"{""min_samples_leaf"": 5, ""n_estimators"": 200}",dd7ab1f3,42,AUC,0.832,0.0193,4.92,Replica de la prueba de Francis
+12,2026-12-02 10:27,Equipo,LogisticaConFuga,"{""C"": 1.0, ""fuga"": true}",dd7ab1f3,42,AUC,0.9652,0.0048,0.15,ALARMA: AUC sospechosamente alto por variable fuga quimico_revelador
