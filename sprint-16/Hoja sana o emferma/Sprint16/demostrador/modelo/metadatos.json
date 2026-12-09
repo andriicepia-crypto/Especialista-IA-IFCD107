@@ -1,0 +1,48 @@
+{
+  "nombre": "Detección de Hojas Enfermas en Cultivos de Patata · Equipo 5 Green",
+  "campos": {
+    "ancho": {
+      "tipo": "entero",
+      "min": 64,
+      "max": 4096,
+      "etiqueta": "Ancho de la imagen (píxeles)"
+    },
+    "alto": {
+      "tipo": "entero",
+      "min": 64,
+      "max": 4096,
+      "etiqueta": "Alto de la imagen (píxeles)"
+    },
+    "brillo": {
+      "tipo": "decimal",
+      "min": 0.0,
+      "max": 255.0,
+      "etiqueta": "Brillo medio (escala 0 a 255)"
+    },
+    "contraste": {
+      "tipo": "decimal",
+      "min": 0.0,
+      "max": 128.0,
+      "etiqueta": "Contraste (desviación típica)"
+    },
+    "verdor": {
+      "tipo": "decimal",
+      "min": -100.0,
+      "max": 100.0,
+      "etiqueta": "Índice de verdor (G - R)"
+    }
+  },
+  "auc_test": 0.837,
+  "f1_macro_test": 0.602,
+  "n_entrenamiento": 1721,
+  "tasa_enfermas_base": 0.929,
+  "entrenado": "2026-12-09",
+  "semilla": 42,
+  "versiones": {
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  },
+  "limitaciones": "Entrenado con hojas aisladas de patata (PlantVillage-Dataset: sana, tizón temprano y tizón tardío). No usar con otras especies ni sustituir la inspección agronómica en campo cuando haya duda."
+}
