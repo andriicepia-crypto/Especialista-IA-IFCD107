@@ -20,24 +20,32 @@ Para que la aplicación local y las pruebas automáticas funcionen sin errores d
 
 ```text
 Sprint16/
-├── README.md                              # Documentación principal del sprint
-├── 04_evaluacion_final_patatas.ipynb      # Notebook de evaluación final, mitigación y métricas
-├── S16_01_demostrador_patatas.ipynb       # Notebook de construcción y verificación del demostrador
-├── inventario_papas_pv.csv                # Dataset tabular de referencia (PlantVillage)
-├── modelo_candidato.joblib                # Modelo base heredado del Sprint 15
-├── demostrador/                           # Aplicación local (Streamlit + FastAPI)
-│   ├── app.py                             # Interfaz web interactiva (entrada manual y subida de foto)
-│   ├── api.py                             # Endpoint REST para inferencia programática
-│   ├── logica.py                          # Validación de rangos, inferencia y reglas de fiabilidad
-│   ├── requirements.txt                   # Dependencias necesarias para ejecutar el demostrador
-│   └── modelo/                            # Artefactos finales exportados desde evaluación
-│       ├── modelo_patatas.joblib          # Modelo final mitigado listo para producción local
-│       └── metadatos.json                 # Esquema de campos, umbrales, tasa base y reglas de aviso
-├── tests/                                 # Batería de pruebas automáticas
-│   └── test_logica.py                     # Tests unitarios con pytest (casos válidos, límites y errores)
-└── docs/                                  # Evidencias gráficas, autoevaluaciones y documentación
-    └── figuras/
-        └── analisis_errores_s16.png       # Gráfica comparativa antes/después de la mitigación
+├── README.md                                  # Documentación principal del sprint
+├── Hoja sana o emferma                        # Carpeta con los archivos para app
+│   ├── README.md                              # Documentación principal de la app
+│   ├── 04_evaluacion_final_patatas.ipynb      # Notebook de evaluación final, mitigación y métricas
+│   ├── S16_01_demostrador_patatas.ipynb       # Notebook de construcción y verificación del demostrador
+│   ├── inventario_papas_pv.csv                # Dataset tabular de referencia (PlantVillage)
+│   ├── modelo_candidato.joblib                # Modelo base heredado del Sprint 15
+│   ├── demostrador/                           # Aplicación local (Streamlit + FastAPI)
+│       ├── app.py                             # Interfaz web interactiva (entrada manual y subida de foto)
+│       ├── api.py                             # Endpoint REST para inferencia programática
+│       ├── logica.py                          # Validación de rangos, inferencia y reglas de fiabilidad
+│       ├── requirements.txt                   # Dependencias necesarias para ejecutar el demostrador
+│       └── modelo/                            # Artefactos finales exportados desde evaluación
+│           ├── modelo_patatas.joblib          # Modelo final mitigado listo para producción local
+│           └── metadatos.json                 # Esquema de campos, umbrales, tasa base y reglas de aviso
+│   ├── tests/                                 # Batería de pruebas automáticas
+│       └── test_logica.py                     # Tests unitarios con pytest (casos válidos, límites y errores)
+│   └── docs/                                  # Evidencias gráficas, autoevaluaciones y documentación
+        └── figuras/
+            └── analisis_errores_s16.png       # Gráfica comparativa antes/después de la mitigación
+
+├── autoevaluacion_andrii.md
+├── autoevaluacion_anzhela.md
+├── autoevaluacion_cristina.md
+├── autoevaluacion_fran.md
+├── autoevaluacion_miguel.md
 ```
 
 ---
